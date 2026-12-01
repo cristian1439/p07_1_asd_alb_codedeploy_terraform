@@ -18,7 +18,7 @@ terraform {
 
   #Configuración para Backend remoto (S3 + lockfile) para trabajo colaborativo
   backend "s3" {
-    bucket       = "infraestructura-calculadora-terraform-state"
+    bucket       = "calculadora-ha-tfstate-cristian1439"
     key          = "prod/terraform.tfstate"
     region       = "us-east-1"
     use_lockfile = true
@@ -39,7 +39,7 @@ locals {
   load_balancer_name    = "gh-elb"
   asg_name              = "gh-asg"
   launch_template_name  = "gh-template"
-  codedeploy_app_name   = "mi-app"
+  codedeploy_app_name   = "mi-app-ha"
   deployment_group_name = "produccion"
 }
 
